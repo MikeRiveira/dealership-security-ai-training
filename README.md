@@ -2,7 +2,9 @@
 
 **A ready-to-run security awareness and responsible-AI training program built for car dealerships**, with New York, New Jersey and federal rules built in.
 
-Seven short animated videos (about 42 minutes total) walk every department through the threats dealerships actually face: fake lender emails, gift-card texts from the "GM", changed payoff wire instructions, shared DMS logins, ransomware, and staff pasting credit details into free chatbots. This repo holds the facilitator guide, the quiz answer key, the legal reference table and a sign-off template so another dealership group can run the same program.
+The program is seven short animated video modules (about 42 minutes total) that walk every department through the threats dealerships actually face: fake lender emails, gift-card texts from the "GM", changed payoff wire instructions, shared DMS logins, ransomware, and staff pasting credit details into free chatbots.
+
+**What's here:** the module outlines, facilitator guide, quiz answer key, legal reference table and sign-off template, so another dealership group can build and run the same program. The videos themselves are used internally and are not included in this repo.
 
 > I created this program as IT Manager for a dealership group with stores across New York and New Jersey. Everything here is generic: the characters, lender and scenarios are invented, and no real company, employee or customer appears in it.
 
@@ -28,7 +30,7 @@ There is also a standalone **AI Compliance Masterclass** (14:45) that combines M
 
 ## How the videos are made
 
-- **Format:** narrated MP4s, 4:53 to 7:03 each, with Pixar-inspired 3D-look animation set in a dealership showroom.
+- **Format:** narrated MP4s, 4:53 to 7:03 each, with 3D-style animation set in a dealership showroom.
 - **Cast:** Byte, a wisecracking cyber-safety mascot car, narrates with car puns. Sam (Sales), Joe (F&I), Rosa (Service), Mike (Accounting), Tony (GM) and Anthony (Marketing) act out each scenario.
 - **Built-in quizzes:** every video ends with 2–3 on-screen questions, pauses 3 seconds, then reveals the answer.
 - **Accessibility:** each video has a matching `.srt` caption file for screen readers and LMS upload.
@@ -46,7 +48,7 @@ There is also a standalone **AI Compliance Masterclass** (14:45) that combines M
 ## Run it at your dealership
 
 1. Have counsel review [legal-references.md](legal-references.md).
-2. Upload the videos and captions to your LMS, SharePoint or a shared drive.
+2. Produce your own short videos from the module table above (or run the modules live as a presentation), then upload them with captions to your LMS, SharePoint or a shared drive.
 3. Assign Modules 1–4 (security) in week 1 and Modules 5–7 (AI and federal rules) in week 2.
 4. Collect a signed [acknowledgment](acknowledgment-form.md) from each employee.
 5. Repeat every year, and refresh Module 6 whenever state AI laws change.
